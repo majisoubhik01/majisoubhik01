@@ -7,10 +7,10 @@
 ![](https://github.com/majisoubhik01/majisoubhik01/blob/main/gif/Black%20Hole%20Entry.gif)
 
 <div align="center">
-<h3><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 🙎‍♂️ Soubhik Maji | 💻 Data Scientist | 🛸 Bengaluru, India <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"></h3>
+<h3><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 🙎‍♂️ Soubhik Maji | 💻 Senior Data Scientist | 🛸 Bengaluru, India <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"></h3>
 </div>
 
-### I am currently a Data Scientist In Subex AI Labs, Bangalore
+### I am currently a Senior Data Scientist In Subex AI Labs, Bangalore
 
 - 🔭 I’m currently working on LLM Deployments 
 - 🌱 I’m currently learning [PyTorch](https://github.com/majisoubhik01/PyTorchSeries) and [Lancghain](https://github.com/majisoubhik01/Learning-Langchain)
